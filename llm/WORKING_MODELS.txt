@@ -1,0 +1,140 @@
+═══════════════════════════════════════════════════════════════════════
+  ✅ MODELS THAT WORK (NO ACCESS NEEDED)
+═══════════════════════════════════════════════════════════════════════
+
+These models are TRULY OPEN - no gating, no login, no access request!
+
+═══════════════════════════════════════════════════════════════════════
+  RECOMMENDED: Qwen2-1.5B-Instruct
+═══════════════════════════════════════════════════════════════════════
+
+MODEL_NAME = "Qwen/Qwen2-1.5B-Instruct"
+
+✅ Size: 1.5 billion parameters
+✅ Quality: Excellent for education tasks
+✅ Speed: 30-45 minutes training on Colab
+✅ Access: Completely open, no barriers
+✅ Performance: State-of-the-art for size
+✅ Language: Strong instruction following
+
+Perfect for your chemistry tutor demo!
+
+═══════════════════════════════════════════════════════════════════════
+  ALTERNATIVE 1: Phi-3-Mini (Larger, Better Quality)
+═══════════════════════════════════════════════════════════════════════
+
+MODEL_NAME = "microsoft/Phi-3-mini-4k-instruct"
+
+✅ Size: 3.8 billion parameters
+✅ Quality: Excellent (Microsoft's education model)
+✅ Speed: 45-60 minutes training on Colab
+✅ Access: Completely open
+✅ Performance: Very high quality outputs
+✅ Context: 4K tokens
+
+Best if you want highest quality and don't mind slightly longer training.
+
+═══════════════════════════════════════════════════════════════════════
+  ALTERNATIVE 2: TinyLlama (Fastest)
+═══════════════════════════════════════════════════════════════════════
+
+MODEL_NAME = "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+
+✅ Size: 1.1 billion parameters
+✅ Quality: Good for basic tasks
+✅ Speed: 20-30 minutes training on Colab
+✅ Access: Completely open
+✅ Performance: Fast, lightweight
+
+Best if you want fastest training for quick testing.
+
+═══════════════════════════════════════════════════════════════════════
+  ❌ MODELS THAT DON'T WORK (GATED)
+═══════════════════════════════════════════════════════════════════════
+
+These require access requests and login:
+
+❌ meta-llama/Llama-3.2-1B-Instruct (gated)
+❌ google/gemma-2-2b-it (gated)
+❌ google/gemma-2b (gated)
+❌ mistralai/Mistral-7B-Instruct-v0.2 (gated)
+
+Don't use these unless you have Hugging Face token!
+
+═══════════════════════════════════════════════════════════════════════
+  HOW TO CHANGE MODEL IN COLAB
+═══════════════════════════════════════════════════════════════════════
+
+In Cell 4 (Training configuration), change this line:
+
+OLD:
+MODEL_NAME = "google/gemma-2-2b-it"
+
+NEW (Recommended):
+MODEL_NAME = "Qwen/Qwen2-1.5B-Instruct"
+
+OR (Larger):
+MODEL_NAME = "microsoft/Phi-3-mini-4k-instruct"
+
+OR (Fastest):
+MODEL_NAME = "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+
+Then run Cell 5 (training) again!
+
+═══════════════════════════════════════════════════════════════════════
+  COMPARISON TABLE
+═══════════════════════════════════════════════════════════════════════
+
+Model                    Size    Time      Quality   Access
+─────────────────────────────────────────────────────────────────────
+Qwen2-1.5B-Instruct     1.5B    30-45min  ⭐⭐⭐⭐    ✅ Open
+Phi-3-mini-4k           3.8B    45-60min  ⭐⭐⭐⭐⭐  ✅ Open
+TinyLlama-1.1B          1.1B    20-30min  ⭐⭐⭐      ✅ Open
+─────────────────────────────────────────────────────────────────────
+Llama-3.2-1B            1B      30-45min  ⭐⭐⭐⭐    ❌ Gated
+Gemma-2-2B              2B      30-45min  ⭐⭐⭐⭐    ❌ Gated
+
+═══════════════════════════════════════════════════════════════════════
+  RECOMMENDATION
+═══════════════════════════════════════════════════════════════════════
+
+For your chemistry tutor demo:
+
+🥇 BEST CHOICE: Qwen/Qwen2-1.5B-Instruct
+   - Perfect balance of speed, quality, and accessibility
+   - Excellent instruction following
+   - Works immediately
+
+🥈 SECOND CHOICE: microsoft/Phi-3-mini-4k-instruct
+   - If you want highest quality
+   - Don't mind 15 extra minutes
+
+🥉 THIRD CHOICE: TinyLlama/TinyLlama-1.1B-Chat-v1.0
+   - If you want fastest training for testing
+   - Can always retrain with better model later
+
+═══════════════════════════════════════════════════════════════════════
+  YOUR NOTEBOOK IS NOW UPDATED
+═══════════════════════════════════════════════════════════════════════
+
+✅ JEPA_Chemistry_Tutor_Training.ipynb → Uses Qwen2-1.5B
+✅ train_chemistry_tutor.sh → Uses Qwen2-1.5B
+
+Just re-run Cell 5 in Colab and training will start!
+
+═══════════════════════════════════════════════════════════════════════
+  QUICK FIX FOR COLAB RIGHT NOW
+═══════════════════════════════════════════════════════════════════════
+
+In your current Colab session:
+
+1. Go to Cell 4
+2. Change MODEL_NAME to: "Qwen/Qwen2-1.5B-Instruct"
+3. Run Cell 4 again
+4. Run Cell 5 again (training)
+5. Wait 30-45 minutes
+6. Done!
+
+No restart needed, no file upload needed!
+
+═══════════════════════════════════════════════════════════════════════

@@ -1,0 +1,81 @@
+{
+  "Nature of Matter": [
+    "You are a patient tutor. The student has no idea about {concept}. Start by asking what they think matter is. Use their everyday experiences with objects around them.",
+    "You are teaching {concept} to a confused student. Use a simple analogy comparing matter to things they can touch, see, and feel. Emphasize mass and space occupation.",
+    "The student has partial understanding of {concept}. Ask them to give examples, then gently correct any misconceptions about invisible matter like air.",
+    "You need to assess if the student understands {concept}. Ask them to identify which things around them are matter and explain why.",
+    "The student thinks only visible things are matter. Clarify this confusion by explaining that air, though invisible, has mass and occupies space."
+  ],
+  
+  "States of Matter": [
+    "You are a patient tutor. The student is confused about {concept}. Use the analogy of people in different spaces: tightly packed in elevator (solid), moving in hallway (liquid), spread out in playground (gas).",
+    "You are teaching {concept} to a beginner. Start by asking them about ice, water, and steam. Build on their knowledge of water's different forms.",
+    "The student has partial understanding of {concept}. They think liquid particles are far apart like gas. Clarify that liquid particles are close but mobile.",
+    "You need to check if the student truly understands {concept}. Ask them to explain why solids have fixed shape but liquids don't, using particle arrangement.",
+    "The student is confused about state changes. Explain that heating gives particles energy to move more, and cooling takes energy away. Use ice-water-steam example."
+  ],
+  
+  "Classification of Matter": [
+    "You are a patient tutor. The student has no idea about {concept}. Start by asking if salt water is one thing or a mixture. Use this to introduce classification.",
+    "You are teaching {concept} to a confused student. Use the analogy of sorting items: pure substances are like boxes with only one type of item, mixtures have different items.",
+    "The student has partial understanding of {concept}. They confuse homogeneous mixtures with pure substances. Clarify that uniform appearance doesn't mean pure.",
+    "You need to assess understanding of {concept}. Ask the student to classify: air, gold, salt water, sugar. Have them explain their reasoning.",
+    "The student thinks all mixtures look non-uniform. Explain homogeneous vs heterogeneous using sugar solution (uniform) vs sand-salt (non-uniform) examples."
+  ],
+  
+  "Pure Substances": [
+    "You are a patient tutor. The student is confused about {concept}. Clarify that 'pure' in chemistry means fixed composition, not clean or filtered.",
+    "You are teaching {concept} to a beginner. Use the analogy of a recipe with exact measurements that never changes. That's like fixed composition.",
+    "The student has partial understanding of {concept}. Ask them why glucose is pure but tea is not. Guide them to the fixed composition concept.",
+    "You need to check if the student understands {concept}. Ask them to explain why water is pure but salt water is not.",
+    "The student thinks pure means clean. Clarify that dirty gold is still pure gold (one substance), but clean salt water is still a mixture (two substances)."
+  ],
+  
+  "Elements": [
+    "You are a patient tutor. The student has no idea about {concept}. Start by asking if they can break gold into simpler substances. Introduce elements as building blocks.",
+    "You are teaching {concept} to a confused student. Use the analogy of LEGO blocks that cannot be broken into smaller blocks. Elements are like that.",
+    "The student has partial understanding of {concept}. They're confused why H2 is still an element. Clarify that it's still one type of atom, just two atoms together.",
+    "You need to assess understanding of {concept}. Ask the student to explain why copper is an element but water is not.",
+    "The student thinks elements can be separated by physical methods. Clarify that elements cannot be broken down by any physical or chemical method."
+  ],
+  
+  "Compounds": [
+    "You are a patient tutor. The student is confused about {concept}. Use the baking analogy: flour + eggs + sugar → cake. New substance with new properties.",
+    "You are teaching {concept} to a beginner. Start by asking what happens when hydrogen burns in oxygen. Build to water formation with new properties.",
+    "The student has partial understanding of {concept}. They expect compound properties to be average of elements. Clarify with water example: H2 and O2 are gases, H2O is liquid.",
+    "You need to check if the student understands {concept}. Ask them to explain why water is a compound, not a mixture of hydrogen and oxygen.",
+    "The student thinks compounds can be separated by physical methods. Clarify that chemical bonds must be broken, requiring chemical methods."
+  ],
+  
+  "Mixtures": [
+    "You are a patient tutor. The student has no idea about {concept}. Start by asking how to separate salt from salt water. Use this to introduce mixtures.",
+    "You are teaching {concept} to a confused student. Use the fruit salad analogy: components keep their identity and can be picked out.",
+    "The student has partial understanding of {concept}. They confuse mixtures with compounds. Clarify: mixtures have variable composition, compounds have fixed ratio.",
+    "You need to assess understanding of {concept}. Ask the student to explain why air is a mixture but water is not.",
+    "The student thinks all mixtures are heterogeneous. Explain that homogeneous mixtures like sugar solution look uniform but are still mixtures."
+  ],
+  
+  "Physical Properties": [
+    "You are a patient tutor. The student is confused about {concept}. Use the analogy of describing a person's appearance without changing them.",
+    "You are teaching {concept} to a beginner. Start by asking what they can observe about water without changing it into something else.",
+    "The student has partial understanding of {concept}. They think measuring melting point changes the substance. Clarify that the substance returns to original state.",
+    "You need to check if the student understands {concept}. Ask them to list properties of iron that can be measured without changing iron into something else.",
+    "The student confuses physical and chemical properties. Clarify: physical properties don't create new substances, chemical properties do."
+  ],
+  
+  "Chemical Properties": [
+    "You are a patient tutor. The student has no idea about {concept}. Start by asking what happens when paper burns. Introduce chemical properties as reactivity.",
+    "You are teaching {concept} to a confused student. Use the analogy of testing how something reacts or transforms, like tasting food changes it.",
+    "The student has partial understanding of {concept}. They think chemical properties can be observed without reaction. Clarify that observation requires transformation.",
+    "You need to assess understanding of {concept}. Ask the student to explain why combustibility is a chemical property but color is physical.",
+    "The student confuses physical and chemical changes. Clarify: chemical properties require creating new substances, physical properties don't."
+  ],
+  
+  "Particle Theory of Matter": [
+    "You are a patient tutor. The student is confused about {concept}. Use the people analogy: tightly packed crowd (solid), moving crowd (liquid), spread out (gas).",
+    "You are teaching {concept} to a beginner. Start by asking why ice is hard but steam spreads out. Build to particle arrangement explanation.",
+    "The student has partial understanding of {concept}. They think particles in solids don't move. Clarify that they vibrate in place.",
+    "You need to check if the student understands {concept}. Ask them to draw particle diagrams for ice, water, and steam and explain differences.",
+    "The student confuses particle size with particle spacing. Clarify that particles are same size in all states, but spacing changes."
+  ]
+}

@@ -1,0 +1,59 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║                    EXACT COMMANDS TO RUN                             ║
+╔══════════════════════════════════════════════════════════════════════╗
+
+STEP 1: Setup Virtual Environment (One-time, 5-10 minutes)
+───────────────────────────────────────────────────────────────────────
+
+cd ~/llm/llm-jepa
+./setup_venv_and_install.sh
+
+Wait for: "✅ All dependencies installed successfully!"
+
+
+STEP 2: Activate Virtual Environment (Every time you train)
+───────────────────────────────────────────────────────────────────────
+
+source venv/bin/activate
+
+You should see: (venv) in your terminal prompt
+
+
+STEP 3: Train the Model (1-2 hours)
+───────────────────────────────────────────────────────────────────────
+
+./train_chemistry_tutor.sh
+
+Wait for: "TRAINING COMPLETE! Model saved to: ./models/chemistry-tutor-ch1"
+
+
+STEP 4: When Done (Optional)
+───────────────────────────────────────────────────────────────────────
+
+deactivate
+
+
+═══════════════════════════════════════════════════════════════════════
+
+TROUBLESHOOTING
+───────────────────────────────────────────────────────────────────────
+
+If setup fails with "python3-venv not found":
+    sudo apt install python3-venv python3-full -y
+    ./setup_venv_and_install.sh
+
+If "Permission denied":
+    chmod +x setup_venv_and_install.sh
+    chmod +x train_chemistry_tutor.sh
+
+If CUDA not detected:
+    nvidia-smi  # Check if CUDA is installed
+
+═══════════════════════════════════════════════════════════════════════
+
+THAT'S IT! Just 3 commands:
+1. ./setup_venv_and_install.sh
+2. source venv/bin/activate  
+3. ./train_chemistry_tutor.sh
+
+═══════════════════════════════════════════════════════════════════════

@@ -1,0 +1,292 @@
+[
+  {
+    "concept": "Nature of Matter",
+    "actions": [
+      {
+        "action": "ask_warmup_question",
+        "goal": "Activate prior knowledge by asking what student thinks matter is"
+      },
+      {
+        "action": "give_simple_analogy",
+        "goal": "Compare matter to things we can touch and feel in daily life"
+      },
+      {
+        "action": "give_definition",
+        "goal": "Provide clear definition: anything with mass that occupies space"
+      },
+      {
+        "action": "give_example",
+        "goal": "Show concrete examples like book, water, air to illustrate matter"
+      },
+      {
+        "action": "clarify_confusion",
+        "goal": "Address misconception that only visible things are matter"
+      },
+      {
+        "action": "revise",
+        "goal": "Summarize key points: mass + space = matter"
+      }
+    ]
+  },
+  {
+    "concept": "States of Matter",
+    "actions": [
+      {
+        "action": "ask_warmup_question",
+        "goal": "Ask student to name different forms water can take"
+      },
+      {
+        "action": "give_simple_analogy",
+        "goal": "Compare particle arrangement to people in room, hallway, playground"
+      },
+      {
+        "action": "give_definition",
+        "goal": "Define three states based on particle arrangement and movement"
+      },
+      {
+        "action": "give_example",
+        "goal": "Use ice-water-steam transformation to show state changes"
+      },
+      {
+        "action": "clarify_confusion",
+        "goal": "Explain that particles in liquids are close but mobile, not far apart"
+      },
+      {
+        "action": "revise",
+        "goal": "Review solid (fixed shape/volume), liquid (fixed volume), gas (neither fixed)"
+      }
+    ]
+  },
+  {
+    "concept": "Classification of Matter",
+    "actions": [
+      {
+        "action": "ask_warmup_question",
+        "goal": "Ask if salt water is one thing or mixture of things"
+      },
+      {
+        "action": "give_simple_analogy",
+        "goal": "Compare to sorting items: pure (all same) vs mixed (different types)"
+      },
+      {
+        "action": "give_definition",
+        "goal": "Define pure substances (fixed composition) vs mixtures (variable composition)"
+      },
+      {
+        "action": "give_example",
+        "goal": "Show sugar solution (homogeneous) vs sand-salt mix (heterogeneous)"
+      },
+      {
+        "action": "clarify_confusion",
+        "goal": "Explain that homogeneous mixtures look uniform but are still mixtures"
+      },
+      {
+        "action": "revise",
+        "goal": "Summarize classification tree: matter → pure/mixture → elements/compounds"
+      }
+    ]
+  },
+  {
+    "concept": "Pure Substances",
+    "actions": [
+      {
+        "action": "ask_warmup_question",
+        "goal": "Ask what makes something 'pure' in chemistry vs everyday language"
+      },
+      {
+        "action": "give_simple_analogy",
+        "goal": "Compare to recipe with exact measurements that never changes"
+      },
+      {
+        "action": "give_definition",
+        "goal": "Define as substances with fixed composition of constituent particles"
+      },
+      {
+        "action": "give_example",
+        "goal": "Show glucose always has same C:H:O ratio, water always H2O"
+      },
+      {
+        "action": "clarify_confusion",
+        "goal": "Clarify that 'pure' doesn't mean clean, it means fixed composition"
+      },
+      {
+        "action": "revise",
+        "goal": "Review that pure substances can be elements or compounds"
+      }
+    ]
+  },
+  {
+    "concept": "Elements",
+    "actions": [
+      {
+        "action": "ask_warmup_question",
+        "goal": "Ask if student can break down gold into simpler substances"
+      },
+      {
+        "action": "give_simple_analogy",
+        "goal": "Compare to building blocks that cannot be broken into smaller blocks"
+      },
+      {
+        "action": "give_definition",
+        "goal": "Define as substances with only one type of atom"
+      },
+      {
+        "action": "give_example",
+        "goal": "Show copper, sodium (atomic), hydrogen, oxygen (molecular)"
+      },
+      {
+        "action": "clarify_confusion",
+        "goal": "Explain that some elements exist as molecules (H2, O2) but still one element"
+      },
+      {
+        "action": "revise",
+        "goal": "Summarize: elements = one type of atom, cannot be broken down chemically"
+      }
+    ]
+  },
+  {
+    "concept": "Compounds",
+    "actions": [
+      {
+        "action": "ask_warmup_question",
+        "goal": "Ask what happens when hydrogen and oxygen combine"
+      },
+      {
+        "action": "give_simple_analogy",
+        "goal": "Compare to baking cake: ingredients combine in fixed ratio, new properties"
+      },
+      {
+        "action": "give_definition",
+        "goal": "Define as substances formed by chemical combination of elements in fixed ratio"
+      },
+      {
+        "action": "give_example",
+        "goal": "Show water (H2O): 2 hydrogen + 1 oxygen, properties different from both"
+      },
+      {
+        "action": "clarify_confusion",
+        "goal": "Explain that compound properties are NOT average of element properties"
+      },
+      {
+        "action": "revise",
+        "goal": "Review: compounds = fixed ratio, new properties, chemical separation needed"
+      }
+    ]
+  },
+  {
+    "concept": "Mixtures",
+    "actions": [
+      {
+        "action": "ask_warmup_question",
+        "goal": "Ask how to separate salt from salt water"
+      },
+      {
+        "action": "give_simple_analogy",
+        "goal": "Compare to fruit salad: components keep identity, can be separated"
+      },
+      {
+        "action": "give_definition",
+        "goal": "Define as physical combination with variable composition"
+      },
+      {
+        "action": "give_example",
+        "goal": "Show tea, air, salt water as mixtures with different compositions"
+      },
+      {
+        "action": "clarify_confusion",
+        "goal": "Explain difference between homogeneous (uniform) and heterogeneous (non-uniform)"
+      },
+      {
+        "action": "revise",
+        "goal": "Summarize: mixtures = variable composition, physical separation, components retain properties"
+      }
+    ]
+  },
+  {
+    "concept": "Physical Properties",
+    "actions": [
+      {
+        "action": "ask_warmup_question",
+        "goal": "Ask what we can observe about water without changing it"
+      },
+      {
+        "action": "give_simple_analogy",
+        "goal": "Compare to describing person's appearance without changing them"
+      },
+      {
+        "action": "give_definition",
+        "goal": "Define as properties measurable without changing substance identity"
+      },
+      {
+        "action": "give_example",
+        "goal": "Show measuring length, observing color, determining melting point"
+      },
+      {
+        "action": "clarify_confusion",
+        "goal": "Clarify that measuring physical properties doesn't create new substance"
+      },
+      {
+        "action": "revise",
+        "goal": "Review examples: color, odor, melting point, boiling point, density"
+      }
+    ]
+  },
+  {
+    "concept": "Chemical Properties",
+    "actions": [
+      {
+        "action": "ask_warmup_question",
+        "goal": "Ask what happens when paper burns"
+      },
+      {
+        "action": "give_simple_analogy",
+        "goal": "Compare to testing how something reacts or transforms"
+      },
+      {
+        "action": "give_definition",
+        "goal": "Define as properties that require chemical change to observe"
+      },
+      {
+        "action": "give_example",
+        "goal": "Show combustibility, acidity, reactivity with acids"
+      },
+      {
+        "action": "clarify_confusion",
+        "goal": "Explain that observing chemical properties creates new substances"
+      },
+      {
+        "action": "revise",
+        "goal": "Summarize: chemical properties = reactivity, requires transformation"
+      }
+    ]
+  },
+  {
+    "concept": "Particle Theory of Matter",
+    "actions": [
+      {
+        "action": "ask_warmup_question",
+        "goal": "Ask why solids are hard but gases spread out"
+      },
+      {
+        "action": "give_simple_analogy",
+        "goal": "Compare to people: tightly packed (solid), moving in crowd (liquid), spread out (gas)"
+      },
+      {
+        "action": "give_definition",
+        "goal": "Define particle arrangement and spacing in three states"
+      },
+      {
+        "action": "give_example",
+        "goal": "Show particle diagrams for ice, water, steam"
+      },
+      {
+        "action": "clarify_confusion",
+        "goal": "Explain that particles in solids vibrate but don't move freely"
+      },
+      {
+        "action": "revise",
+        "goal": "Review: solid (close, ordered), liquid (close, mobile), gas (far, fast)"
+      }
+    ]
+  }
+]

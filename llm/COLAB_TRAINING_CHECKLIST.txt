@@ -1,0 +1,202 @@
+═══════════════════════════════════════════════════════════════════════
+  GOOGLE COLAB TRAINING CHECKLIST
+═══════════════════════════════════════════════════════════════════════
+
+Follow these steps in order. Check each box as you complete it.
+
+═══════════════════════════════════════════════════════════════════════
+  BEFORE YOU START (5 minutes)
+═══════════════════════════════════════════════════════════════════════
+
+□ 1. Verify files exist on your computer:
+     cd ~/llm/llm-jepa
+     ls -lh finetune.py
+     ls -lh datasets/chemistry_ch1_train_final.jsonl
+     ls -lh datasets/chemistry_ch1_test_final.jsonl
+     ls -lh JEPA_Chemistry_Tutor_Training.ipynb
+
+□ 2. Have Google account ready (free)
+
+□ 3. Have stable internet connection
+
+═══════════════════════════════════════════════════════════════════════
+  STEP 1: OPEN COLAB (2 minutes)
+═══════════════════════════════════════════════════════════════════════
+
+□ 1. Open browser: https://colab.research.google.com/
+
+□ 2. Sign in with Google account
+
+□ 3. Click: File → Upload notebook
+
+□ 4. Select: JEPA_Chemistry_Tutor_Training.ipynb
+
+□ 5. Wait for notebook to load
+
+═══════════════════════════════════════════════════════════════════════
+  STEP 2: ENABLE GPU (1 minute) ⚠️ CRITICAL!
+═══════════════════════════════════════════════════════════════════════
+
+□ 1. Click: Runtime → Change runtime type
+
+□ 2. Hardware accelerator → Select "GPU" (not None or TPU)
+
+□ 3. Click: Save
+
+□ 4. Verify: Run first cell, should show "✅ GPU Available!"
+
+═══════════════════════════════════════════════════════════════════════
+  STEP 3: INSTALL DEPENDENCIES (3 minutes)
+═══════════════════════════════════════════════════════════════════════
+
+□ 1. Run Cell 2 (Install dependencies)
+
+□ 2. Wait for installation to complete
+
+□ 3. Verify output shows:
+     ✅ PyTorch
+     ✅ Transformers
+     ✅ PEFT
+     ✅ CUDA available: True
+
+═══════════════════════════════════════════════════════════════════════
+  STEP 4: UPLOAD FILES (2 minutes)
+═══════════════════════════════════════════════════════════════════════
+
+□ 1. Run Cell 3 (Upload files)
+
+□ 2. When prompted, upload: finetune.py
+
+□ 3. When prompted, upload: chemistry_ch1_train_final.jsonl
+
+□ 4. When prompted, upload: chemistry_ch1_test_final.jsonl
+
+□ 5. Verify output shows all 3 files uploaded
+
+═══════════════════════════════════════════════════════════════════════
+  STEP 5: START TRAINING (30-60 minutes)
+═══════════════════════════════════════════════════════════════════════
+
+□ 1. Run Cell 4 (Configuration) - just displays settings
+
+□ 2. Run Cell 5 (Training) - this takes 30-60 minutes
+
+□ 3. Keep browser tab open (don't close!)
+
+□ 4. Monitor progress:
+     - Should show "Epoch 1/4", "Epoch 2/4", etc.
+     - Loss values should decrease
+     - GPU usage should be 80-100%
+
+□ 5. Wait for "Training complete!" message
+
+═══════════════════════════════════════════════════════════════════════
+  STEP 6: DOWNLOAD MODEL (5 minutes)
+═══════════════════════════════════════════════════════════════════════
+
+□ 1. Run Cell 6 (Download model)
+
+□ 2. Wait for zip file to be created
+
+□ 3. File downloads automatically: chemistry-tutor-ch1.zip
+
+□ 4. Save to: ~/Downloads/
+
+□ 5. Verify file size: ~2 GB
+
+═══════════════════════════════════════════════════════════════════════
+  STEP 7: EXTRACT MODEL ON YOUR COMPUTER (2 minutes)
+═══════════════════════════════════════════════════════════════════════
+
+□ 1. Open terminal on your computer
+
+□ 2. Run:
+     cd ~/llm/llm-jepa
+     mkdir -p models
+     unzip ~/Downloads/chemistry-tutor-ch1.zip -d models/
+
+□ 3. Verify:
+     ls -lh models/chemistry-tutor-ch1/
+
+□ 4. Should show files like:
+     - pytorch_model.bin
+     - config.json
+     - tokenizer_config.json
+
+═══════════════════════════════════════════════════════════════════════
+  OPTIONAL: TEST MODEL IN COLAB (5 minutes)
+═══════════════════════════════════════════════════════════════════════
+
+□ 1. Run Cell 7 (Test model)
+
+□ 2. Should generate a sample teaching response
+
+□ 3. Verify model is working correctly
+
+═══════════════════════════════════════════════════════════════════════
+  NEXT STEPS (On Your Computer)
+═══════════════════════════════════════════════════════════════════════
+
+□ Phase 2D: Train action classifier (30 min, no GPU needed)
+   See START_HERE.md section "After Training: What to Do"
+
+□ Phase 2E: Test complete system (5 min)
+   Run: python3 demo_auto.py
+
+═══════════════════════════════════════════════════════════════════════
+  TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════════
+
+Problem: "No GPU detected"
+Solution:
+  □ Runtime → Change runtime type → GPU → Save
+  □ Runtime → Restart runtime
+  □ Run Cell 1 again to verify
+
+Problem: "CUDA out of memory"
+Solution:
+  □ In Cell 4, change:
+    BATCH_SIZE = 2
+    GRAD_ACCUM = 8
+  □ Runtime → Restart runtime
+  □ Run all cells again
+
+Problem: "Upload failed"
+Solution:
+  □ Check file exists on your computer
+  □ Check internet connection
+  □ Try uploading again
+
+Problem: "Training too slow"
+Solution:
+  □ Run in a cell: !nvidia-smi
+  □ Should show GPU usage ~80-100%
+  □ If showing CPU, GPU not enabled
+
+═══════════════════════════════════════════════════════════════════════
+  SUMMARY
+═══════════════════════════════════════════════════════════════════════
+
+Total time: ~45-75 minutes
+  - Setup: 10 minutes
+  - Training: 30-60 minutes
+  - Download: 5 minutes
+
+What you get:
+  ✅ Trained JEPA chemistry tutor model
+  ✅ Model on your local machine
+  ✅ Ready for action classifier training
+  ✅ Ready for integration and testing
+
+═══════════════════════════════════════════════════════════════════════
+  READY TO START?
+═══════════════════════════════════════════════════════════════════════
+
+Open: https://colab.research.google.com/
+Upload: JEPA_Chemistry_Tutor_Training.ipynb
+Enable GPU: Runtime → Change runtime type → GPU
+Run all: Runtime → Run all
+
+Good luck! 🚀
+
+═══════════════════════════════════════════════════════════════════════

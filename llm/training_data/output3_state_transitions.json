@@ -1,0 +1,5722 @@
+[
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Nature of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Nature of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "States of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "States of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Classification of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Classification of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Pure Substances",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Pure Substances",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Elements",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Elements",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Compounds",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Compounds",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Mixtures",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Mixtures",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Physical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Physical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Chemical Properties",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Chemical Properties",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "no_idea"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "no_idea"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    },
+    "action": "clarify_confusion",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    },
+    "action": "give_simple_analogy",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "confused"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "revise",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "understood"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "no_idea"
+    },
+    "action": "ask_warmup_question",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_definition",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    }
+  },
+  {
+    "state_t": {
+      "concept": "Particle Theory of Matter",
+      "level": "partial"
+    },
+    "action": "give_example",
+    "state_t1": {
+      "concept": "Particle Theory of Matter",
+      "level": "understood"
+    }
+  }
+]

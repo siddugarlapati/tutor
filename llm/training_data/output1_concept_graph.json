@@ -1,0 +1,115 @@
+{
+  "chapter": "Unit 1: Some Basic Concepts of Chemistry",
+  "concepts": [
+    {
+      "name": "Nature of Matter",
+      "prerequisites": [],
+      "sub_concepts": ["mass", "space", "physical existence"],
+      "confusions": [
+        "Confusing matter with energy",
+        "Thinking only visible things are matter",
+        "Not understanding that air is matter"
+      ],
+      "examples": ["book", "pen", "water", "air", "living beings"]
+    },
+    {
+      "name": "States of Matter",
+      "prerequisites": ["Nature of Matter"],
+      "sub_concepts": ["solid", "liquid", "gas", "particle arrangement", "interconversion"],
+      "confusions": [
+        "Thinking particles in liquids are as far apart as in gases",
+        "Not understanding that state changes are reversible",
+        "Confusing shape and volume properties"
+      ],
+      "examples": ["ice-water-steam", "solid sugar", "liquid water", "air as gas"]
+    },
+    {
+      "name": "Classification of Matter",
+      "prerequisites": ["Nature of Matter"],
+      "sub_concepts": ["pure substances", "mixtures", "homogeneous", "heterogeneous"],
+      "confusions": [
+        "Thinking all mixtures look non-uniform",
+        "Confusing solutions with pure substances",
+        "Not understanding that air is a mixture"
+      ],
+      "examples": ["sugar solution (homogeneous)", "salt and sugar mix (heterogeneous)", "air (homogeneous mixture)"]
+    },
+    {
+      "name": "Pure Substances",
+      "prerequisites": ["Classification of Matter"],
+      "sub_concepts": ["fixed composition", "elements", "compounds"],
+      "confusions": [
+        "Thinking pure means clean or filtered",
+        "Confusing elements with compounds",
+        "Not understanding fixed composition concept"
+      ],
+      "examples": ["copper (element)", "water (compound)", "glucose (compound)", "gold (element)"]
+    },
+    {
+      "name": "Elements",
+      "prerequisites": ["Pure Substances"],
+      "sub_concepts": ["atoms", "single type of atoms", "cannot be broken down"],
+      "confusions": [
+        "Thinking elements can be separated by physical methods",
+        "Confusing atoms and molecules of elements",
+        "Not understanding that some elements exist as molecules"
+      ],
+      "examples": ["sodium", "copper", "hydrogen gas (H2)", "oxygen gas (O2)"]
+    },
+    {
+      "name": "Compounds",
+      "prerequisites": ["Pure Substances", "Elements"],
+      "sub_concepts": ["molecules", "fixed ratio", "different properties from elements", "chemical separation"],
+      "confusions": [
+        "Thinking compounds can be separated by physical methods",
+        "Not understanding fixed ratio concept",
+        "Expecting compound properties to be average of element properties"
+      ],
+      "examples": ["water (H2O)", "carbon dioxide (CO2)", "ammonia", "sugar"]
+    },
+    {
+      "name": "Mixtures",
+      "prerequisites": ["Classification of Matter"],
+      "sub_concepts": ["variable composition", "physical separation", "components retain properties"],
+      "confusions": [
+        "Thinking all mixtures are heterogeneous",
+        "Confusing mixtures with compounds",
+        "Not understanding that mixture composition can vary"
+      ],
+      "examples": ["tea", "air", "salt water", "sand and iron filings"]
+    },
+    {
+      "name": "Physical Properties",
+      "prerequisites": ["Properties of Matter"],
+      "sub_concepts": ["color", "odor", "melting point", "boiling point", "density", "no composition change"],
+      "confusions": [
+        "Thinking measuring physical properties changes the substance",
+        "Confusing physical and chemical properties",
+        "Not understanding that physical properties are characteristic"
+      ],
+      "examples": ["measuring length", "observing color", "determining melting point", "measuring density"]
+    },
+    {
+      "name": "Chemical Properties",
+      "prerequisites": ["Properties of Matter"],
+      "sub_concepts": ["composition", "reactivity", "combustibility", "requires chemical change"],
+      "confusions": [
+        "Thinking chemical properties can be observed without reaction",
+        "Confusing physical changes with chemical changes",
+        "Not understanding that chemical properties require transformation"
+      ],
+      "examples": ["acidity", "basicity", "combustibility", "reactivity with acids"]
+    },
+    {
+      "name": "Particle Theory of Matter",
+      "prerequisites": ["States of Matter"],
+      "sub_concepts": ["particles in motion", "particle arrangement", "particle spacing", "forces between particles"],
+      "confusions": [
+        "Thinking particles are stationary in solids",
+        "Not understanding particle spacing differences",
+        "Confusing particle size with particle spacing"
+      ],
+      "examples": ["close-packed particles in solids", "mobile particles in liquids", "far-apart particles in gases"]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║           GOOGLE COLAB TRAINING - QUICK CHECKLIST                    ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+BEFORE YOU START
+────────────────────────────────────────────────────────────────────────
+□ Have Google account
+□ Files ready on local machine:
+  □ finetune.py
+  □ datasets/chemistry_ch1_train_final.jsonl
+  □ datasets/chemistry_ch1_test_final.jsonl
+□ Stable internet connection
+□ 1 hour of free time
+
+
+STEP 1: OPEN COLAB (2 minutes)
+────────────────────────────────────────────────────────────────────────
+□ Go to: https://colab.research.google.com/
+□ Sign in with Google account
+□ File → Upload notebook
+□ Upload: JEPA_Chemistry_Tutor_Training.ipynb
+
+
+STEP 2: ENABLE GPU (1 minute) ⚠️ IMPORTANT!
+────────────────────────────────────────────────────────────────────────
+□ Runtime → Change runtime type
+□ Hardware accelerator → GPU
+□ Click Save
+□ Verify: Run first cell, should show "✅ GPU Available!"
+
+
+STEP 3: INSTALL DEPENDENCIES (3 minutes)
+────────────────────────────────────────────────────────────────────────
+□ Run cell 2 (Install Dependencies)
+□ Wait for installation
+□ Verify: Should show "✅ PyTorch", "✅ CUDA available: True"
+
+
+STEP 4: UPLOAD FILES (2 minutes)
+────────────────────────────────────────────────────────────────────────
+□ Run cell 3 (Upload Files)
+□ Upload finetune.py when prompted
+□ Upload chemistry_ch1_train_final.jsonl when prompted
+□ Upload chemistry_ch1_test_final.jsonl when prompted
+□ Verify: Should show "✅ Files uploaded"
+
+
+STEP 5: TRAIN MODEL (30-60 minutes) ☕
+────────────────────────────────────────────────────────────────────────
+□ Run cell 4 (Configuration)
+□ Run cell 5 (Training)
+□ Keep browser tab open
+□ Monitor progress
+□ Wait for: "✅ Training completed!"
+
+
+STEP 6: DOWNLOAD MODEL (5 minutes)
+────────────────────────────────────────────────────────────────────────
+□ Run cell 6 (Download)
+□ Wait for zip creation
+□ Download chemistry-tutor-ch1.zip
+□ Save to ~/Downloads/
+
+
+STEP 7: EXTRACT ON LOCAL MACHINE
+────────────────────────────────────────────────────────────────────────
+□ cd ~/llm/llm-jepa
+□ mkdir -p models
+□ unzip ~/Downloads/chemistry-tutor-ch1.zip -d models/
+□ Verify: ls -lh models/chemistry-tutor-ch1/
+
+
+OPTIONAL: TEST IN COLAB
+────────────────────────────────────────────────────────────────────────
+□ Run cell 7 (Test Model)
+□ Verify: Should generate teaching response
+
+
+═══════════════════════════════════════════════════════════════════════
+
+TROUBLESHOOTING
+────────────────────────────────────────────────────────────────────────
+
+❌ "No GPU detected"
+   → Runtime → Change runtime type → GPU → Save → Restart
+
+❌ "CUDA out of memory"
+   → In cell 4, change: BATCH_SIZE = 2, GRAD_ACCUM = 8
+
+❌ "Upload failed"
+   → Check file exists, check internet, try again
+
+❌ "Training too slow"
+   → Verify GPU enabled (not CPU)
+   → Run: !nvidia-smi to check GPU usage
+
+❌ "Session disconnected"
+   → Keep browser tab active
+   → Training should finish in < 1 hour
+
+═══════════════════════════════════════════════════════════════════════
+
+TIME ESTIMATE
+────────────────────────────────────────────────────────────────────────
+Setup:     5-10 minutes
+Training:  30-60 minutes
+Download:  5 minutes
+Total:     45-75 minutes
+
+═══════════════════════════════════════════════════════════════════════
+
+WHAT YOU'LL HAVE
+────────────────────────────────────────────────────────────────────────
+✅ Trained JEPA chemistry tutor model
+✅ Saved in: ~/llm/llm-jepa/models/chemistry-tutor-ch1/
+✅ Ready for Phase 2D (action classifier)
+✅ Ready for Phase 2E (integration & testing)
+
+═══════════════════════════════════════════════════════════════════════
+
+NEXT STEPS (on your local machine)
+────────────────────────────────────────────────────────────────────────
+1. Train action classifier (30 min, no GPU needed)
+2. Integrate into tutor system (30 min)
+3. Test with students!
+
+═══════════════════════════════════════════════════════════════════════
+
+START NOW: https://colab.research.google.com/
+
+Upload: JEPA_Chemistry_Tutor_Training.ipynb
+
+═══════════════════════════════════════════════════════════════════════

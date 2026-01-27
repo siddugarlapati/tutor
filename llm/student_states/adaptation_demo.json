@@ -1,0 +1,35 @@
+{
+  "student_id": "adaptation_demo",
+  "topics_learned": [],
+  "current_topic": "variables",
+  "difficulty_level": "beginner",
+  "interaction_history": [
+    {
+      "timestamp": "2026-01-26T09:47:08.489165",
+      "question": "I'm confused about this",
+      "action": "ask_guiding_question",
+      "response": "That's a great question about variables. Before I explain, can you tell me what you already know about this? What have you tried so far?"
+    },
+    {
+      "timestamp": "2026-01-26T09:47:08.791141",
+      "question": "I'm confused about this",
+      "action": "provide_example",
+      "response": "Here's a concrete example to illustrate variables: Imagine you're... [example would continue here]. Can you see how this relates to your question?"
+    },
+    {
+      "timestamp": "2026-01-26T09:47:09.092985",
+      "question": "I'm confused about this",
+      "action": "explain_concept",
+      "response": "Let me break down variables for you step by step. First, think of it as... [explanation would continue here]. Does this make sense so far?"
+    },
+    {
+      "timestamp": "2026-01-26T09:47:09.394801",
+      "question": "I'm confused about this",
+      "action": "explain_concept",
+      "response": "Let me break down variables for you step by step. First, think of it as... [explanation would continue here]. Does this make sense so far?"
+    }
+  ],
+  "common_mistakes": [],
+  "last_interaction": "2026-01-26T09:47:09.394872",
+  "created_at": "2026-01-26T09:47:08.486469"
+}
